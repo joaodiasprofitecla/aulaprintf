@@ -10,9 +10,10 @@ int main()
       {
           printf("Três números\n");
           scanf("%d", &var2);
+            if(var1==var2)
+                {
+                    var3=1;    
+                }
       {
 
-    
-      
-  
 }
