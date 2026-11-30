@@ -8,7 +8,7 @@ int main()
 
     while(var3!=0)
       {
-          printf("Três números\n");
+          printf("\nTrês números\n");
           scanf("%d", &var2);
             if(var1==var2)
                 {
